@@ -1,182 +1,76 @@
 # Hi, I'm Kiran Kuppula 👋
 
-**AI/ML Engineer** building intelligent developer tools and AI-powered productivity systems.
+**Senior Software Engineer** building AI-assisted development workflows for large, real-world codebases.
 
-🎓 **Purdue University** — Post Graduate Program in AI & Machine Learning (2024-2025)  
-💼 **14+ years at Blackboard** — Deep EdTech domain expertise (Learn LMS, Ultra UI)
-
----
-
-## 🚀 What I Build
-
-I specialize in **AI-assisted software development** — tools that help engineers ship faster and safer.
+💼 **15 years at Blackboard** — Learn LMS and the Ultra experience, from monolith to cloud microservices  
+🎓 **Purdue University** — Post Graduate Program in AI & Machine Learning (2024–2025)
 
 ---
 
-### 🤖 PR Reviewer Bot
+## 🚀 What I'm working on (2026)
 
-**Autonomous multi-agent PR reviewer that runs 24/7 and posts structured code reviews.**
+### 🧭 AI-assisted development lifecycle for an enterprise engineering org
 
-```
-┌─────────────────────────────────────────────────────────┐
-│  PR Reviewer Bot (Polling Loop)                         │
-│                                                         │
-│  1. Polls GitHub for PRs assigned to you                │
-│  2. Fetches diff, filters ignored files                 │
-│  3. Delegates to specialist agent team                  │
-│  4. Posts structured review with inline comments        │
-└─────────────┬───────────────────────────────────────────┘
-              │
-              ▼
-┌─────────────────────────────────────────────────────────┐
-│  Review Team (Agno Coordinate Mode)                     │
-│                                                         │
-│  ┌──────────────┐  ┌──────────────┐                    │
-│  │ Architecture │  │   Security   │                    │
-│  │   Reviewer   │  │   Reviewer   │                    │
-│  └──────────────┘  └──────────────┘                    │
-│  ┌──────────────┐  ┌──────────────┐                    │
-│  │ Performance  │  │   Testing    │                    │
-│  │   Reviewer   │  │   Reviewer   │                    │
-│  └──────────────┘  └──────────────┘                    │
-│                                                         │
-│  → Findings deduplicated & consolidated                 │
-│  → Decision: APPROVE / COMMENT / REQUEST_CHANGES        │
-└─────────────────────────────────────────────────────────┘
-```
+I help build and run an internal **AI-driven development lifecycle**: coding agents take a feature from requirements through design, construction and testing, with a human approval gate at every stage, across many repositories at once.
 
-**Key Features:**
-- 4 specialist agents: Architecture, Security, Performance, Testing
-- Severity-based decisions (critical → request changes, nit → approve)
-- Inline comments on exact lines with suggestions
-- Configurable file ignore patterns, draft PR handling
-- SQLite state tracking (no duplicate reviews)
+My contributions, all reusable across teams:
 
-**Stack:** Python • Agno Framework • Claude (GitHub Models) • Pydantic • SQLite
+- **Agent skills** — requirement-based self-QA evidence, work-item tracker sync, incremental delivery (small branches, micro-PRs, a delivery dashboard), source-grounded API answers, onboarding, PR descriptions, status reporting
+- **Opt-in workflow extensions** — parallel execution of independent work units, scope baselining and change control, chat-based stakeholder notifications with replies captured back into the project record, readiness checks before a project starts, infrastructure and pipeline guardrails
+- **Governance** — architecture decision records for the above, and branch-protection rules that keep humans in the loop
+- **Developer experience** — MCP servers and local-development shortcuts so work in progress can be tried in the real product
+
+**Stack:** Claude Code • Agent skills & hooks • MCP • Bash • Python • Markdown-as-spec
 
 ---
 
-### 🔍 Code RAG MCP
+### 🏗️ Production engineering
 
-**Semantic code search MCP server — find code by meaning, not keywords.**
+- Features and fixes across the LMS and its serverless microservices, delivered as small, reviewable PR stacks
+- Data privacy and compliance capabilities spanning the core platform and cloud services
+- Assignment and assessment features in the Ultra experience, including accessibility work
+- Serverless services on AWS with infrastructure as code, from pipeline setup to edge routing
+- **Code review** — hundreds of pull requests reviewed each year across the core and UI codebases
 
-- Natural language queries → relevant code chunks with file paths and line numbers
-- ChromaDB vector store with per-repo isolation
-- Find semantically related files (e.g., "what else changes when I touch this file?")
-- Plugs into any MCP-compatible editor (OpenCode, Cursor, etc.)
-
-**Stack:** Python • ChromaDB • Sentence Transformers • MCP Protocol
-
----
-
-### 🔄 Multi-Agent Workflow
-
-**4-agent pipeline with gated approvals for safe AI-assisted code changes.**
-
-```
-User Requirement → Discovery → Implementation → Test → Verification → PR Ready
-                      │              │             │           │
-                   Gate 1         Gate 2        Gate 3      Gate 4
-                (approve?)     (approve?)    (approve?)   (approve?)
-```
-
-- Discovery Agent: read-only analysis, produces implementation contract
-- Implementation Agent: minimal safe code changes following contract
-- Test Agent: adds tests following existing conventions
-- Verification Agent: final review, produces PR-ready output
-- Structured reports at every stage with Teams notifications
-
-**Stack:** Shell • OpenCode • Claude Opus • Markdown Reports
+**Stack:** Java • PostgreSQL • TypeScript/React • Python • AWS (CDK, Lambda) • Jenkins • Azure DevOps
 
 ---
 
-### 📊 PR Review Dashboard
+## 🧰 Earlier AI tooling projects
 
-**AI-powered pull request triage — zero dependencies, single HTML file.**
+| Project | What it does | Stack |
+|---|---|---|
+| **PR Reviewer Bot** 🔒 | Multi-agent reviewer (architecture, security, performance, testing) that polls for PRs and posts inline reviews | Python • Agno • Claude • SQLite |
+| **Code RAG MCP** 🔒 | Semantic code search MCP server — find code by meaning, per-repo vector isolation | Python • ChromaDB • MCP |
+| **Multi-Agent Workflow** 🔒 | Discovery → Implementation → Test → Verification pipeline with gated approvals | Shell • OpenCode • Claude |
+| **PR Review Dashboard** 🔒 | Single-file PR triage with risk scoring, AI summaries and voice control | Vanilla HTML/CSS/JS |
+| [**Log Ocean**](https://github.com/kkuppula/log-ocean) | Drop log files, get timeline, causal chains and plain-English root cause from a local LLM | Vanilla JS • Ollama |
+| [**OpenCode pipeline config**](https://github.com/kkuppula/my-opencode-projects) | Agents, skills, modes and tools for a multi-repo coding pipeline | Markdown • Shell |
+| **ADO & Jenkins skills** 🔒 | Natural-language Azure DevOps queries; build-failure root cause and DORA metrics | Python |
 
-- Auto-classifies PR risk (low/medium/high/critical)
-- AI-generated summaries of changes
-- Voice control for hands-free triage
-- Keyboard shortcuts for rapid review workflow
-- Works offline after initial load
-
-**Stack:** Vanilla HTML/CSS/JS • Zero dependencies • LocalStorage
-
----
-
-### 🌊 Log Ocean
-
-**Drop log files, get instant AI-powered insights.**
-
-- Drag-and-drop log file analysis
-- Pattern detection (errors, warnings, anomalies)
-- Streaming LLM explanations with local model support
-- Timeline visualization of incidents
-
-**Stack:** Python • Local LLM • Streaming UI
+🔒 = private personal project. Happy to grant access for learning, collaboration or interview discussions — message me on [LinkedIn](https://www.linkedin.com/in/kirankuppula/).
 
 ---
 
-### 📋 ADO Query Skill
+## 🛠️ Tech stack
 
-**Ask Azure DevOps questions in plain English.**
-
-- "How many bugs were filed this sprint?" → WIQL query → results
-- Velocity tracking, regression analysis, team metrics
-- Plugs into OpenCode as a skill
-
-**Stack:** Python • Azure DevOps API • WIQL • MCP
+**AI engineering:** Claude Code • Agent skills • MCP servers • Multi-agent orchestration • RAG & embeddings • Prompt and context engineering  
+**Backend:** Java • Python • Node.js • REST APIs • PostgreSQL  
+**Frontend:** React • TypeScript • Angular  
+**Cloud & DevOps:** AWS (CDK, Lambda, API Gateway, CloudWatch) • Docker • Jenkins • GitHub Actions • Azure DevOps
 
 ---
 
-### 🔧 Jenkins Skill
+## 💡 How I work
 
-**Build failure analysis with LLM-powered root cause identification.**
+> *AI should augment developers, not replace them — better tools, faster feedback, safer deployments.*
 
-- "Why did the build fail?" → fetches logs → identifies root cause
-- DORA metrics tracking
-- Failure pattern recognition across builds
-
-**Stack:** Python • Jenkins API • LLM Analysis
+- **Gated workflows** — AI proposes, humans approve at every stage
+- **Evidence over assertion** — tests, traceability and decision logs are first-class artifacts
+- **Production-ready** — tools that hold up on a 2M+ LOC codebase with hundreds of engineers
 
 ---
 
-## 📦 Source Code Access
-
-All repositories are **private**. Interested in the source code?
-
-1. **Connect with me** on [LinkedIn](https://www.linkedin.com/in/kirankuppula/)
-2. **Send a message** with which project(s) you'd like access to
-3. I'll grant you collaborator access
-
-> 💡 *Happy to share for learning, collaboration, or interview discussions — just reach out!*
-
----
-
-## 🛠️ Tech Stack
-
-**AI/ML:** LLM APIs (Claude, GPT-4) • RAG Pipelines • Embeddings • Multi-Agent Systems • Prompt Engineering  
-**Backend:** Python • Java • Node.js • REST APIs • PostgreSQL  
-**Frontend:** React • TypeScript • Angular • Tailwind CSS  
-**DevOps:** Docker • Jenkins • GitHub Actions • Azure DevOps
-
----
-
-## 💡 Philosophy
-
-> *"AI should augment developers, not replace them — better tools, faster feedback, safer deployments."*
-
-I focus on:
-- **Semantic understanding** — RAG and embeddings over keyword search
-- **Gated workflows** — AI proposes, humans approve
-- **Production-ready** — not demos, but tools that work on real 2M+ LOC codebases
-
----
-
-## 📫 Let's Connect
+## 📫 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/kirankuppula/)
-
----
-
-*Currently exploring opportunities in AI-powered developer tools and EdTech.*
