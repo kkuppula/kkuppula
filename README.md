@@ -1,6 +1,6 @@
 # Hi, I'm Kiran Kuppula 👋
 
-**Senior Software Engineer** building AI-assisted development workflows for large, real-world codebases.
+**Staff Software Engineer** building AI-assisted development workflows for large, real-world codebases.
 
 💼 **15 years at Blackboard** — Learn LMS and the Ultra experience, from monolith to cloud microservices  
 🎓 **Purdue University** — Post Graduate Program in AI & Machine Learning (2024–2025)
